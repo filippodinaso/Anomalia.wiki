@@ -37,3 +37,11 @@ I controller ricevono le richieste delle schermate e le inoltrano alle classi ch
 * **Repository (pattern architetturale):** RepositoryPartite definisce le operazioni di salvataggio e caricamento; RepositoryPartiteJson le realizza usando un file JSON.
 * **Registry:** le interfacce RegistroAbilità, RegistroNemici, RegistroInnocui e RegistroTalenti definiscono l’accesso ai contenuti tramite identificativo. ContenutiDiBase riunisce i registri usati dal gioco.
 * **Builder Pattern:** La classe annidata "Costruttore" all'interno di MappaCapitolo permette di comporre la mappa passo passo, aggiungendo nodi, partenza e collegamenti.
+
+# Registri e contenuti
+
+I registri definiscono come la logica accede ai contenuti tramite un ID. Le interfacce RegistroAbilità, RegistroNemici, RegistroInnocui e RegistroTalenti separano questa ricerca dalle definizioni concrete.
+
+ContenutiAbilità, ContenutiNemici, ContenutiInnocui e ContenutiTalenti implementano i rispettivi registri e raccolgono i dati dei contenuti disponibili: abilità e costi, nemici e valori, processi innocui e relativi effetti, talenti e potenziamenti. ContenutiDiBase riunisce questi registri e li fornisce all’applicazione.
+
+Anche i capitoli sono definiti separatamente dalla loro gestione: Capitolo1 fornisce la definizione della mappa, DefinizioneCapitolo stabilisce cosa deve offrire una definizione di capitolo e RegistroCapitoli conserva quelle registrate e crea la mappa richiesta.
