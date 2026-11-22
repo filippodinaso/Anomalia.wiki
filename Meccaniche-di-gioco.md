@@ -1,6 +1,6 @@
-## Meccaniche
+# Meccaniche
 
-### Esplorazione della mappa
+## Esplorazione della mappa
 
 La mappa è composta da nodi collegati e l’avanzamento è gestito dalla classe AvanzamentoCapitolo.
 
@@ -13,7 +13,7 @@ Le tre tipologie di nodo implementate sono:
 * **Nodo checkpoint** -> salvataggio, rigenerazioneIntegrità e negozio.
 * **Nodo boss** -> implementazione di nodo combattimento, distingue il nodo ma non aggiunge regole.
 
-### Combattimento a turni
+## Combattimento a turni
 
 Scontro gestisce i turni del giocatore e dei nemici, all’inizio dello scontro la CPU viene ripristinata, lo scudo azzerato e le abilità rese pronte.
 Durante il proprio turno:
@@ -24,7 +24,7 @@ Durante il proprio turno:
 
 Quando il giocatore termina il turno, agiscono i nemici ancora in combattimento. Lo scontro finisce con la vittoria quando non rimangono nemici mentre se l’integrità del giocatore scende a zero, finisce con la sconfitta. I nemici sconfitti assegnano Frammenti Dati spendibii nei checkpoint.
 
-### Comportamento dei nemici
+## Comportamento dei nemici
 
 Ogni nemico agisce secondo il comportamento assegnato alla sua definizione.
 
@@ -35,13 +35,13 @@ Ogni nemico agisce secondo il comportamento assegnato alla sua definizione.
 
 Il livello di un nemico dipende dal rango assegnato al nodo combattimento e dal livello di Anomalia del giocatore.
 
-### Processi innocui
+## Processi innocui
 
 Durante uno scontro il giocatore può assorbire o eliminare un processo innocuo. Ogni scelta applica effetti diversi, mostrati nella schermata.
 
 Se il processo non viene gestito, il suo contatore diminuisce alla fine del turno dei nemici. Quando arriva a zero, il processo decade e viene sostituito dal nemico associato.
 
-### Safe Room e progressione
+## Safe Room e progressione
 
 Nella Safe Room il giocatore può spendere Frammenti Dati per acquistare abilità e aumentare il livello di Anomalia.
 
@@ -49,7 +49,7 @@ Nella Safe Room il giocatore può spendere Frammenti Dati per acquistare abilit�
 * Aumentare il livello di Anomalia ha un costo fisso in Frammenti Dati e dà un bonus all'integrità massima.
 * L’aumento di Anomalia propone un talento casuale per ogni ramo. Il talento impatterà in modo diverso sulle statistiche del giocatore a seconda del ramo.
 
-### Checkpoint e sconfitta
+## Checkpoint e sconfitta
 
 Al primo ingresso nel checkpoint viene ripristinata tutta l’integrità e il nodo diventa il punto di respawn. 
 
