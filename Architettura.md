@@ -30,7 +30,7 @@ I controller ricevono le richieste delle schermate e le inoltrano alle classi ch
 * **ControllerScontro**: coordina le azioni dello scontro e comunica alla partita la vittoria o la sconfitta.
 * **ControllerSafeRoom**: gestisce gli acquisti, la scelta dei talenti e la modifica del deck.
 
-## Design Pattern Utilizzati
+# Design Pattern Utilizzati
 
 * **Strategy Pattern:** Comportamento permette di assegnare comportamenti diversi ai nemici. Le implementazioni sono ComportamentoAssalto, ComportamentoSabotaggio, ComportamentoSupporto e ComportamentoBoss.
 * **Factory:** FabbricaScontri crea gli scontri a partire dal giocatore, dal nodo e dai registri dei contenuti. FabbricaComportamento crea il comportamento associato al nemico in base al suo livello.
