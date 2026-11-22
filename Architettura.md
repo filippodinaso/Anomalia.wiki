@@ -32,8 +32,8 @@ I controller ricevono le richieste delle schermate e le inoltrano alle classi ch
 
 ## Design Pattern Utilizzati
 
-**Strategy Pattern:** Comportamento permette di assegnare comportamenti diversi ai nemici. Le implementazioni sono ComportamentoAssalto, ComportamentoSabotaggio, ComportamentoSupporto e ComportamentoBoss.
-**Factory:** FabbricaScontri crea gli scontri a partire dal giocatore, dal nodo e dai registri dei contenuti. FabbricaComportamento crea il comportamento associato al nemico in base al suo livello.
-**Repository (pattern architetturale):** RepositoryPartite definisce le operazioni di salvataggio e caricamento; RepositoryPartiteJson le realizza usando un file JSON.
-**Registry:** le interfacce RegistroAbilità, RegistroNemici, RegistroInnocui e RegistroTalenti definiscono l’accesso ai contenuti tramite identificativo. ContenutiDiBase riunisce i registri usati dal gioco.
-**Builder Pattern:** La classe annidata "Costruttore" all'interno di MappaCapitolo permette di comporre la mappa passo passo, aggiungendo nodi, partenza e collegamenti.
+* **Strategy Pattern:** Comportamento permette di assegnare comportamenti diversi ai nemici. Le implementazioni sono ComportamentoAssalto, ComportamentoSabotaggio, ComportamentoSupporto e ComportamentoBoss.
+* **Factory:** FabbricaScontri crea gli scontri a partire dal giocatore, dal nodo e dai registri dei contenuti. FabbricaComportamento crea il comportamento associato al nemico in base al suo livello.
+* **Repository (pattern architetturale):** RepositoryPartite definisce le operazioni di salvataggio e caricamento; RepositoryPartiteJson le realizza usando un file JSON.
+* **Registry:** le interfacce RegistroAbilità, RegistroNemici, RegistroInnocui e RegistroTalenti definiscono l’accesso ai contenuti tramite identificativo. ContenutiDiBase riunisce i registri usati dal gioco.
+* **Builder Pattern:** La classe annidata "Costruttore" all'interno di MappaCapitolo permette di comporre la mappa passo passo, aggiungendo nodi, partenza e collegamenti.
