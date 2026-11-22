@@ -1,6 +1,6 @@
-## Struttura MVC
+# Struttura MVC
 
-### 1. Model (Dominio)
+## 1. Model (Dominio)
 
 Contiene lo stato della partita e le regole che determinano come cambia durante il gioco. Nel progetto è composto dalle classi di `dominio` e da alcune classi di `logica`.
 
@@ -9,7 +9,7 @@ Contiene lo stato della partita e le regole che determinano come cambia durante 
 * **MappaCapitolo, Nodo e AvanzamentoCapitolo**: rappresentano la mappa, i collegamenti tra i nodi e lo stato di avanzamento.
 * **Partita, Scontro e Negozio`**: gestiscono le regole e le fasi principali della partita, dei combattimenti e degli acquisti.
 
-### 2. View (Visualizzazione)
+## 2. View (Visualizzazione)
 
 È responsabile dell’interfaccia grafica e mostra al giocatore lo stato della partita. Le schermate sono realizzate con JavaFX.
 
@@ -22,7 +22,7 @@ Contiene lo stato della partita e le regole che determinano come cambia durante 
 * **anomalia.css**: definisce lo stile grafico delle schermate.
 * **GestoreSchermate**: coordina la navigazione tra le schermate JavaFX e mantiene il riferimento alla partita corrente.
 
-### 3. Controller (Logica di Controllo)
+## 3. Controller (Logica di Controllo)
 
 I controller ricevono le richieste delle schermate e le inoltrano alle classi che gestiscono le regole del gioco.
 
