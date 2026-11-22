@@ -26,9 +26,9 @@ Contiene lo stato della partita e le regole che determinano come cambia durante 
 
 I controller ricevono le richieste delle schermate e le inoltrano alle classi che gestiscono le regole del gioco.
 
-**ControllerPartita**: avvia, carica e salva la partita; gestisce l’ingresso nei nodi e l’avanzamento.
-**ControllerScontro**: coordina le azioni dello scontro e comunica alla partita la vittoria o la sconfitta.
-**ControllerSafeRoom**: gestisce gli acquisti, la scelta dei talenti e la modifica del deck.
+* **ControllerPartita**: avvia, carica e salva la partita; gestisce l’ingresso nei nodi e l’avanzamento.
+* **ControllerScontro**: coordina le azioni dello scontro e comunica alla partita la vittoria o la sconfitta.
+* **ControllerSafeRoom**: gestisce gli acquisti, la scelta dei talenti e la modifica del deck.
 
 ## Design Pattern Utilizzati
 
